@@ -8,7 +8,7 @@
     "css": "src/styles.css",
     "baseColor": "stone",
     "cssVariables": true,
-    "prefix": "y"
+    "prefix": ""
   },
   "aliases": {
     "components": "@/components",
@@ -20,6 +20,6 @@
   "iconLibrary": "hugeicons",
   "rtl": false,
   "menuColor": "default",
-  "menuAccent": "subtle",
+  "menuAccent": "bold",
   "registries": {}
 }
